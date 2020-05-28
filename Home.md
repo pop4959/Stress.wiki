@@ -1,7 +1,7 @@
 Welcome to the Stress wiki!
 
-- [Configuration](../Configuration)
+- [Configuration](./Configuration)
 
-- [Permissions](../Permissions)
+- [Permissions](./Permissions)
 
-- [Tests](../Tests)
+- [Tests](./Tests)
