@@ -12,7 +12,7 @@ Parameter descriptions:
 
 `rx (optional)` Region x coordinate (between -58593 and 58593) to generate. Defaults to a random value.
 
-`ry (optional)` Region y coordinate (between -58593 and 58593) to generate. Defaults to a random value.
+`rz (optional)` Region y coordinate (between -58593 and 58593) to generate. Defaults to a random value.
 
 `world (optional)` The world to generate a region in. Defaults to the primary server world.
 
@@ -20,7 +20,7 @@ Examples:
 
 `/stress test=chunkgen` generates a random region in the primary world.
 
-`/stress test=chunkgen world=world_nether rx=12345 ry=-12345` generates region 12345,-12345 in world_nether.
+`/stress test=chunkgen world=world_nether rx=12345 rz=-12345` generates region 12345,-12345 in world_nether.
 
 
 ## Chunk Load
@@ -31,7 +31,7 @@ Parameter descriptions:
 
 `rx (optional)` Region x coordinate (between -58593 and 58593) to generate. Defaults to the value last used in the chunk generation test, or 1 if not run.
 
-`ry (optional)` Region y coordinate (between -58593 and 58593) to generate. Defaults to the value last used in the chunk generation test, or 1 if not run.
+`rz (optional)` Region y coordinate (between -58593 and 58593) to generate. Defaults to the value last used in the chunk generation test, or 1 if not run.
 
 `world (optional)` The world to generate a region in. Defaults to the value last used in the chunk generation test, or the primary server world if not run.
 
@@ -39,7 +39,7 @@ Examples:
 
 `/stress test=chunkload` loads chunks for the last region generated or 1,1 in the primary server world.
 
-`/stress test=chunkload rx=5 ry=10 world=world` loads chunks for region 5,10 in world.
+`/stress test=chunkload rx=5 rz=10 world=world` loads chunks for region 5,10 in world.
 
 ## Command
 
